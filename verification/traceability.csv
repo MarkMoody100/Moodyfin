@@ -1,0 +1,58 @@
+roadmap_id,scope,requirements,acceptance_tests,evidence_status
+APP-01,Jellyfin server/web upgrade,MF-F01 MF-F02 MF-F05 MF-F24,T01 T03 T21,Planned / see documented historical status; not executed
+APP-02,Jellyseerr to Seerr,MF-F07 MF-F08,T05,Planned / see documented historical status; not executed
+APP-03,File Transformation and Plugin Pages,MF-F10 MF-F21,T08,Planned / see documented historical status; not executed
+APP-04,Home Screen Sections,MF-F03 MF-F09,T02 T07,Planned / see documented historical status; not executed
+APP-05,Jellyfin Enhanced,MF-F10,T08,Planned / see documented historical status; not executed
+APP-06,Jellyfish theme/custom identity,MF-F06 MF-F10 MF-F28,T08 T16 T22,Planned / see documented historical status; not executed
+APP-07,Integrated requests and discovery,MF-F07 MF-F08 MF-F26,T05 T06,Planned / see documented historical status; not executed
+APP-08,Playback Reporting,MF-F13,T11,Planned / see documented historical status; not executed
+APP-09,Reco+,MF-F09 MF-F19,T07,Planned / see documented historical status; not executed
+APP-10,SmartLists,MF-F09,T07,Planned / see documented historical status; not executed
+APP-11,Media Bar,MF-F03 MF-F09,T07 T22,Planned / see documented historical status; not executed
+APP-12,Intro Skipper / TheIntroDB,MF-F11 MF-F23,T09 T19,Planned / see documented historical status; not executed
+APP-13,CS Ratings,MF-F12,T10,Planned / see documented historical status; not executed
+APP-14,Bonfire/KefinTweaks/Jellyfin Tweaks evaluation,MF-F10 MF-F28,T08 T22,Planned / see documented historical status; not executed
+APP-15,SuggestArr,MF-F14,T12,Planned / see documented historical status; not executed
+APP-16,Streamystats,MF-F13,T11,Planned / see documented historical status; not executed
+APP-17,Posterizarr,MF-F12 MF-F23,T10 T19,Planned / see documented historical status; not executed
+APP-18,Tunarr,MF-F15,T13,Planned / see documented historical status; not executed
+APP-19,Homarr redesign,MF-F16,T14,Planned / see documented historical status; not executed
+APP-20,Ollama,MF-F17 MF-F23,T15 T19,Planned / see documented historical status; not executed
+APP-21,Semantic search,MF-F18,T15,Planned / see documented historical status; not executed
+APP-22,Conversational discovery,MF-F18,T15 T22,Planned / see documented historical status; not executed
+APP-23,AI recommendations/requests,MF-F19,T05 T15,Planned / see documented historical status; not executed
+APP-24,Per-user personalization,MF-F06 MF-F19 MF-F26,T04 T16,Planned / see documented historical status; not executed
+APP-25,Cross-client,MF-F20 MF-F24 MF-F28,T02 T16 T22,Planned / see documented historical status; not executed
+APP-26,Performance/security audit,MF-F24 MF-F25 MF-F27,T17 T21 T23 T24 T26,Planned / see documented historical status; not executed
+INF-01,VM/CPU/memory/GPU/storage/network/transcoding optimization (grouped),MF-F05 MF-F23 MF-F24 MF-F25,T03 T18 T21,Exact individual label unresolved
+INF-02,VM/CPU/memory/GPU/storage/network/transcoding optimization (grouped),MF-F05 MF-F23 MF-F24 MF-F25,T03 T18 T21,Exact individual label unresolved
+INF-03,VM/CPU/memory/GPU/storage/network/transcoding optimization (grouped),MF-F05 MF-F23 MF-F24 MF-F25,T03 T18 T21,Exact individual label unresolved
+INF-04,VM/CPU/memory/GPU/storage/network/transcoding optimization (grouped),MF-F05 MF-F23 MF-F24 MF-F25,T03 T18 T21,Exact individual label unresolved
+INF-05,VM/CPU/memory/GPU/storage/network/transcoding optimization (grouped),MF-F05 MF-F23 MF-F24 MF-F25,T03 T18 T21,Exact individual label unresolved
+INF-06,VM/CPU/memory/GPU/storage/network/transcoding optimization (grouped),MF-F05 MF-F23 MF-F24 MF-F25,T03 T18 T21,Exact individual label unresolved
+INF-07,VM/CPU/memory/GPU/storage/network/transcoding optimization (grouped),MF-F05 MF-F23 MF-F24 MF-F25,T03 T18 T21,Exact individual label unresolved
+INF-08,VM/CPU/memory/GPU/storage/network/transcoding optimization (grouped),MF-F05 MF-F23 MF-F24 MF-F25,T03 T18 T21,Exact individual label unresolved
+INF-09,VM/CPU/memory/GPU/storage/network/transcoding optimization (grouped),MF-F05 MF-F23 MF-F24 MF-F25,T03 T18 T21,Exact individual label unresolved
+INF-10,VM/CPU/memory/GPU/storage/network/transcoding optimization (grouped),MF-F05 MF-F23 MF-F24 MF-F25,T03 T18 T21,Exact individual label unresolved
+INF-11,VM/CPU/memory/GPU/storage/network/transcoding optimization (grouped),MF-F05 MF-F23 MF-F24 MF-F25,T03 T18 T21,Exact individual label unresolved
+INF-12,VM/CPU/memory/GPU/storage/network/transcoding optimization (grouped),MF-F05 MF-F23 MF-F24 MF-F25,T03 T18 T21,Exact individual label unresolved
+INF-13,VM/CPU/memory/GPU/storage/network/transcoding optimization (grouped),MF-F05 MF-F23 MF-F24 MF-F25,T03 T18 T21,Exact individual label unresolved
+INF-14,VM/CPU/memory/GPU/storage/network/transcoding optimization (grouped),MF-F05 MF-F23 MF-F24 MF-F25,T03 T18 T21,Exact individual label unresolved
+INF-15,VM/CPU/memory/GPU/storage/network/transcoding optimization (grouped),MF-F05 MF-F23 MF-F24 MF-F25,T03 T18 T21,Exact individual label unresolved
+INF-16,VM/CPU/memory/GPU/storage/network/transcoding optimization (grouped),MF-F05 MF-F23 MF-F24 MF-F25,T03 T18 T21,Exact individual label unresolved
+INF-17,VM/CPU/memory/GPU/storage/network/transcoding optimization (grouped),MF-F05 MF-F23 MF-F24 MF-F25,T03 T18 T21,Exact individual label unresolved
+INF-18,RAM transcoding,MF-F05 MF-F23 MF-F24 MF-F25,T03 T18,Recovered scope; not executed
+INF-19,SSD/discard/TRIM/ZFS optimization (grouped),MF-F05 MF-F23 MF-F24 MF-F25,T03 T18 T21,Exact individual label unresolved
+INF-20,SSD/discard/TRIM/ZFS optimization (grouped),MF-F05 MF-F23 MF-F24 MF-F25,T03 T18 T21,Exact individual label unresolved
+INF-21,SSD/discard/TRIM/ZFS optimization (grouped),MF-F05 MF-F23 MF-F24 MF-F25,T03 T18 T21,Exact individual label unresolved
+INF-22,SSD/discard/TRIM/ZFS optimization (grouped),MF-F05 MF-F23 MF-F24 MF-F25,T03 T18 T21,Exact individual label unresolved
+INF-22A,Scrub/integrity,MF-F23 MF-F25,T18 T20,Recovered scope; not executed
+INF-23,NAS,MF-F05 MF-F23 MF-F24 MF-F25,T18 T25,Recovered scope; not executed
+INF-24,Download/unpack contention,MF-F05 MF-F23 MF-F24 MF-F25,T18 T19,Recovered scope; not executed
+INF-25,Monitoring,MF-F05 MF-F23 MF-F24 MF-F25,T14 T20,Recovered scope; not executed
+INF-26,Scratch storage,MF-F05 MF-F23 MF-F24 MF-F25,T18 T21,Recovered scope; not executed
+INF-27,Resource policies,MF-F05 MF-F23 MF-F24 MF-F25,T19,Recovered scope; not executed
+INF-28,Resource Manager,MF-F05 MF-F23 MF-F24 MF-F25,T19 T20,Recovered scope; not executed
+INF-29,GPU preemption,MF-F05 MF-F23 MF-F24 MF-F25,T18 T19,Recovered scope; not executed
+INF-30,Acceptance,MF-F05 MF-F23 MF-F24 MF-F25,T18 T19 T21 T24,Recovered scope; not executed

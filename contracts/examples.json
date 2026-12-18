@@ -1,0 +1,66 @@
+{
+  "bootstrap": {
+    "serverId": "synthetic-server",
+    "contractMin": "1.0",
+    "contractMax": "1.0",
+    "policyRevision": "p1",
+    "capabilities": [
+      {
+        "id": "seerr.requests",
+        "status": "unavailable",
+        "reasonCode": "provider_offline"
+      }
+    ],
+    "rows": [
+      {
+        "rowId": "jellyfin.continue",
+        "kind": "continueWatching",
+        "title": "Continue Watching",
+        "source": "jellyfin",
+        "order": 0,
+        "pageSize": 20
+      }
+    ],
+    "preferences": {
+      "revision": "r1",
+      "values": {},
+      "lockedKeys": [],
+      "editableKeys": []
+    },
+    "navigation": [
+      "home",
+      "library",
+      "search"
+    ]
+  },
+  "externalCard": {
+    "ref": {
+      "kind": "external",
+      "itemKey": "synthetic-external",
+      "mediaType": "movie",
+      "title": "Example Movie",
+      "externalNamespace": "tmdb",
+      "externalId": "123456"
+    },
+    "availability": {
+      "state": "requestable"
+    },
+    "allowedActions": [
+      "request.propose"
+    ]
+  },
+  "requestAction": {
+    "type": "request.submit",
+    "targetKey": "synthetic-external",
+    "parameters": {
+      "proposalId": "synthetic-proposal",
+      "confirmed": true
+    }
+  },
+  "error": {
+    "code": "provider_unavailable",
+    "message": "Requests temporarily unavailable",
+    "correlationId": "synthetic-correlation",
+    "retryable": true
+  }
+}

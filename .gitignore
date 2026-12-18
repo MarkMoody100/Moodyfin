@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.jks
+*.keystore
+secrets/
+private/
+logs/
+*.sqlite*
+*.db
+.DS_Store
